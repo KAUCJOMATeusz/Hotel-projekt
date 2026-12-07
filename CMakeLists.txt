@@ -4,4 +4,5 @@ project(Hotel)
 set(CMAKE_CXX_STANDARD 20)
 
 add_executable(Hotel main.cpp
-        Pokoj.h)
+        Room.h
+        Reservation.h)
