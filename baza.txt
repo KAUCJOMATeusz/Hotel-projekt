@@ -1,7 +1,0 @@
-typ;numer;cena;status;Rozmiar;
-Standard;101;240;wolny;Single
-Standard;201;350;zajęty;Double
-Standard;301;320;wolny;Double
-Executive;401;340;wolny;Signle
-Executive;501;400;zajęty;Double
-Deluxe;601;600;zajęty;Quad
